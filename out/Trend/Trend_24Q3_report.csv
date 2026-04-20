@@ -1,0 +1,16 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+海外獲利佔比在 FY21 至 FY23 呈現什麼趨勢？,北美洲占比逐年增加，至2024年前三季達到52%。,下降,1,0.2,,24Q3,27,,Trend,24Q3,Trend.csv
+FY21 到 FY23 的信用卡手續費淨收益呈現什麼趨勢？,FY21 到 FY23 的信用卡手續費淨收益呈現上升趨勢。,上升,5,1.0,,24Q3,17,,Trend,24Q3,Trend.csv
+FY21 到 FY23 的財富管理手續費淨收益呈現什麼趨勢？,"FY21 到 FY23 的財富管理手續費淨收益呈現上升趨勢，由11,783 NT$MN 增加到11,344 NT$MN，年成長率為7.1%。",先降後升,1,0.2,,24Q3,18,,Trend,24Q3,Trend.csv
+FY16～FY21傳統型壽險-儲蓄型的收入有什麼變化？,FY16至FY21傳統型壽險-儲蓄型的收入從680.7 NT$BN下降到465.6 NT$BN，下降了215.1 NT$BN，下降幅度為31.4%。,下降,5,1.0,,24Q3,20,,Trend,24Q3,Trend.csv
+FY21～FY23健康及意外險的收入有什麼變化？,NA，因為圖片中沒有提供健康及意外險的收入數據。,上升,0,0.0,,24Q3,32,,Trend,24Q3,Trend.csv
+從 FY19 到 FY21，VNB/FYP 的變化趨勢為何？,NA，因為圖片中沒有提供FY19到FY21的VNB/FYP數據。,下降,0,0.0,,24Q3,22,,Trend,24Q3,Trend.csv
+損益兩平資產報酬率從 FY22 到 9M24 呈現什麼趨勢？,損益兩平資產報酬率從 FY22 到 9M24 呈現下降趨勢。,下降,5,1.0,,24Q3,23,,Trend,24Q3,Trend.csv
+FY20 到 FY22 的負債成本呈現什麼趨勢？,NA，因為圖片中沒有提供FY20到FY22的負債成本數據。,下降,0,0.0,,24Q3,22,,Trend,24Q3,Trend.csv
+請說明國泰人壽 FY22～9M24 現金股利收入的變化趨勢。,國泰人壽 FY22 至 9M24 的現金股利收入先降後升，FY22 较 FY21 增加了 4.8 NT$BN，而 9M24 比 FY23 下降了 4.4 NT$BN。總體趨勢顯示現金股利收入在這段時間內有起伏，但總體上呈現上升趨勢。,下降,1,0.2,,24Q3,27,,Trend,24Q3,Trend.csv
+FY22～9M24 帳面淨值呈現什麼趨勢？,FY22～9M24 帳面淨值呈現上升趨勢。,上升,5,1.0,,24Q3,28,,Trend,24Q3,Trend.csv
+從 FY21 到 FY23，國泰金控的稅後淨利呈現什麼趨勢？,NA，因為圖片中沒有提供國泰金控的稅後淨利數據。,先降後升,0,0.0,,24Q3,27,,Trend,24Q3,Trend.csv
+從1H23 到 1H24，每股盈餘呈現什麼趨勢？,NA，因為圖片中沒有提供1H23和1H24每股盈餘的數據。,上升,0,0.0,,24Q3,5,,Trend,24Q3,Trend.csv
+國泰金控 FY22 到 1H24 的帳面淨值呈現什麼趨勢？,國泰金控 FY22 到 1H24 的帳面淨值呈現上升趨勢。,逐年上升,5,1.0,,24Q3,28,,Trend,24Q3,Trend.csv
+Avg. rate of interest-earning assets 從 1Q23 到 1H24 呈現什麼趨勢？,NA，該圖表未提供從1Q23到1H24的Avg. rate of interest-earning assets數據。,上升,0,0.0,,24Q3,34,,Trend,24Q3,Trend.csv
+外幣放款金額從 FY22 到 1H24 是否逐年穩定上升？,NA，因為缺少 1H24 的數據。,先降後升,0,0.0,,24Q3,15,,Trend,24Q3,Trend.csv

@@ -1,0 +1,16 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+SME 放款金額從 FY20 到  FY24 是否逐年穩定上升？,是的，SME放款金額從FY20到FY24逐年穩定上升。,逐步成長,5,1.0,,24Q4,17,,Trend,24Q4,Trend.csv
+海外獲利佔比在 FY20 至 FY24 呈現什麼趨勢？,海外獲利佔比在 FY20 至 FY24 呈現先降後升的趨勢。,下滑後上升,5,1.0,,24Q4,18,,Trend,24Q4,Trend.csv
+FY21 到 FY24 的信用卡手續費淨收益呈現什麼趨勢？,FY21 到 FY24 的信用卡手續費淨收益呈現上升趨勢。,上升,5,1.0,,24Q4,19,,Trend,24Q4,Trend.csv
+FY22 到 FY24 的財富管理手續費淨收益呈現什麼趨勢？,FY22 到 FY24 的財富管理手續費淨收益呈現上升趨勢。,上升,5,1.0,,24Q4,20,,Trend,24Q4,Trend.csv
+FY19～FY23傳統型壽險－保障型的收入有什麼變化？,FY19～FY23傳統型壽險－保障型的收入有NA，因為FY23的數據缺失。,上升,1,0.2,,24Q4,22,,Trend,24Q4,Trend.csv
+FY22～FY24健康及意外險的收入有什麼變化？,FY22～FY24健康及意外險的收入有30%的年成长。,上升,4,0.8,,24Q4,24,,Trend,24Q4,Trend.csv
+損益兩平資產報酬率從 FY22 到 FY24 呈現什麼趨勢？,損益兩平資產報酬率從 FY22 到 FY24 呈現下降趨勢。,下滑,5,1.0,,24Q4,25,,Trend,24Q4,Trend.csv
+FY22 到 FY24 的負債成本呈現什麼趨勢？,FY22 到 FY24 的負債成本呈現穩定趨勢，維持在 3.74% 至 3.78% 之間。,上升,1,0.2,,24Q4,25,,Trend,24Q4,Trend.csv
+請說明 FY21～FY23 避險後投資收益率的變化趨勢。,FY21 至 FY23 避險後投資收益率分別為 4.92%、3.73% 和 3.28%，呈現下降趨勢。,下滑,5,1.0,,24Q4,27,,Trend,24Q4,Trend.csv
+請說明 FY22～FY24 現金股利收入的變化趨勢。,FY22～FY24 現金股利收入的變化趨勢為先增後減，從 FY21 的 20.0 NT$BN 增長至 FY22 的 24.8 NT$BN，再降至 FY24 的 16.8 NT$BN。,下滑,1,0.2,,24Q4,28,,Trend,24Q4,Trend.csv
+FY22～FY24 帳面淨值呈現什麼趨勢？,FY22～FY24 帳面淨值呈現上升趨勢。,上升,5,1.0,,24Q4,9,,Trend,24Q4,Trend.csv
+從 9M23 到 9M24，國泰金控的稅後淨利呈現什麼趨勢？,NA，因為圖片中沒有提供9M23到9M24的數據。,上升,0,0.0,,24Q4,8,,Trend,24Q4,Trend.csv
+從 FY21 到 FY23，每股盈餘呈現什麼趨勢？,NA，因為圖片中沒有提供每股盈餘的數據。,先降後升,0,0.0,,24Q4,26,,Trend,24Q4,Trend.csv
+Net interest margin 從 1Q24 到 9M24 呈現什麼趨勢？,Net interest margin 从 1Q24 到 9M24 呈现上升趋势，从 1.54% 上升到 1.55%。,上升,5,1.0,,24Q4,15,,Trend,24Q4,Trend.csv
+SME 放款金額從 FY22 到  9M24 是否逐年穩定上升？,NA，因為圖片中沒有提供 9M24 的數據。,穩定上升,0,0.0,,24Q4,17,,Trend,24Q4,Trend.csv

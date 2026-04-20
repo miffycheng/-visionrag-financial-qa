@@ -1,0 +1,12 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+FY24 的稅後淨利與 FY23 相比成長多少億元？,FY24 的稅後淨利為 111.2 億元，FY23 的稅後淨利為 51.5 億元。成長差值為 111.2 - 51.5 = 59.7 億元。,597,5,1.0,,24Q4,8,,Compare,24Q4,Compare.csv
+FY24 的普通股每股淨值相較於 FY23 成長了多少元？,FY24 的普通股每股淨值相較於 FY23 成長了 6.8 元。,6.8,5,1.0,,24Q4,9,,Compare,24Q4,Compare.csv
+在 FY24 的放款結構中，哪一項金額占比最高？,在 FY24 的放款結構中，房屋貸款金額占比最高，為 50.1%。,房屋貸款,5,1.0,,24Q4,14,,Compare,24Q4,Compare.csv
+FY24 的海外獲利較 FY23 成長了多少 ％？,FY24 的海外獲利較 FY23 成長了 97.5%。,100,3,0.6,,24Q4,18,,Compare,24Q4,Compare.csv
+FY24 與 FY23 相比，手續費淨收益總額成長了多少 %？,FY24 與 FY23 相比，手續費淨收益總額成長了 40.7%。,34,1,0.2,,24Q4,20,,Compare,24Q4,Compare.csv
+FY24 相比 FY23，總保費收入成長了多少 %？,NA，因為缺少 FY23 的總保費收入數據。,5,0,0.0,,24Q4,23,,Compare,24Q4,Compare.csv
+新契約價值在 FY24 較 FY23 成長多少 %？,新契約價值在 FY24 較 FY23 成長 30%。,30%,5,1.0,,24Q4,24,,Compare,24Q4,Compare.csv
+FY23 與 FY24 的避險後投資收益率相比，哪一年表現較好？,FY23 的避險後投資收益率為 3.28%，而 FY24 的避險後投資收益率為 3.74%。因此，FY24 的表現較好。,FY24,5,1.0,,24Q4,27,,Compare,24Q4,Compare.csv
+FY24 與 FY23 的「避險前經常性投資收益率」相差多少個百分點？,FY24 與 FY23 的「避險前經常性投資收益率」相差 0.08 個百分點。,-0.02,1,0.2,,24Q4,27,,Compare,24Q4,Compare.csv
+FY24 的現金股利收入與 FY23相比成長多少億元？,FY24 的現金股利收入為 16.8 NT$BN，FY23 的現金股利收入為 19.7 NT$BN。兩者相比，FY24 比 FY23 成長了 -2.9 NT$BN。,-29,4,0.8,,24Q4,28,,Compare,24Q4,Compare.csv
+9M24 的稅後淨利與 9M23 相比成長多少億元？,NA，該圖表未提供9M24的稅後淨利數據。,437,0,0.0,,24Q4,9,,Compare,24Q4,Compare.csv

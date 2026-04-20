@@ -1,0 +1,17 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+國泰世華銀行 2024 年第一季的海外獲利較去年同期成長或衰退了多少 ％？,-41%,-41%,5,1.0,,24Q1,16,,Compare,24Q1,Compare.csv
+國泰世華銀行 1Q24 與 1Q23 相比，手續費淨收益總額成長了多少 ％？,國泰世華銀行 1Q24 與 1Q23 相比，手續費淨收益總額成長了 43%。,43%,5,1.0,,24Q1,17,,Compare,24Q1,Compare.csv
+國泰人壽 1Q24 相比 1Q23，總保費收入成長或衰退了多少 ％？,-4%,-4%,5,1.0,,24Q1,20,,Compare,24Q1,Compare.csv
+國泰世華銀行 FY22 與 FY23 財富管理手續費收益增加了多少億元？,"NA
+
+缺少 FY22 和 FY23 的財富管理手續費收益數據。",7.49,0,0.0,,24Q1,17,,Compare,24Q1,Compare.csv
+國泰人壽 FY22 與 FY21 的 VNB/FYP 成長了多少 %？,FY22 與 FY21 的 VNB/FYP 成長了 6%。,6%,5,1.0,,24Q1,22,,Compare,24Q1,Compare.csv
+國泰人壽 1Q24 與 FY23 相比，損益兩平資產報酬率成長或衰退了多少 %？,NA，因為圖片中沒有提供 1Q24 的損益兩平資產報酬率數據。,-0.14,0,0.0,,24Q1,23,,Compare,24Q1,Compare.csv
+國泰人壽 FY23 國內股票的 Weight 相較於 FY22 增減了多少個百分比？,NA，缺少 FY22 的國內股票 Weight 數據。,1.5,0,0.0,,24Q1,22,,Compare,24Q1,Compare.csv
+2023 年底調整後淨值與 2022 年底相比，增加多少億元？,"652.3 - 519.6 = 132.7
+
+結論：2023年底調整後淨值與2022年底相比，增加了132.7億元。",1327,4,0.8,,24Q1,40,,Compare,24Q1,Compare.csv
+2023 年底有效契約價值與 2022 年底相比，增加多少億元？,55,550,1,0.2,,24Q1,41,,Compare,24Q1,Compare.csv
+1Q24 與 1Q23 的「避險前經常性投資收益率」相差多少個百分點？,1Q24 與 1Q23 的「避險前經常性投資收益率」相差 0.08 個百分點。,0.08,5,1.0,,24Q1,26,,Compare,24Q1,Compare.csv
+國泰人壽 FY22 與 FY21 的現金股利收入相比，增加多少億元？,4.8 NT$BN,48,3,0.6,,24Q1,27,,Compare,24Q1,Compare.csv
+FY23 的普通股每股淨值相較 FY22 增加了多少元？,FY23 的普通股每股淨值相較 FY22 增加了 12.9 元。,12.9,5,1.0,,24Q1,7,,Compare,24Q1,Compare.csv

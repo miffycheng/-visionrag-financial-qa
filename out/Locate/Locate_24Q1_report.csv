@@ -1,0 +1,13 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+國泰金控在東南亞市場營運現況顯示在哪裡？,國泰金控在東南亞市場營運現況顯示在越南、柬埔寨、香港、新加坡、馬來西亞、寮國、菲律賓、緬甸、泰國和印尼。,第 10 頁,2,0.4,0,24Q1,9,|locate_fallback_strict,Locate,24Q1,Locate.csv
+國泰世華銀行的存款結構數據在哪裡？,國泰世華銀行的存款結構數據位於右側的柱狀圖中。活期存款佔比為65.6%，定期存款佔比為34.4%。,第 13 頁,2,0.4,0,24Q1,12,"|locate_any_overlap gold=[13] pred=[4, 6]",Locate,24Q1,Locate.csv
+國泰世華銀行淨利差在哪一頁？,13,第 14 頁,1,0.2,0,24Q1,13,|locate_any_overlap gold=[14] pred=[13],Locate,24Q1,Locate.csv
+國泰世華銀行資產品質逾放比及備抵呆帳覆蓋率出現在第幾頁？,14,第 15 頁,1,0.2,0,24Q1,14,|locate_any_overlap gold=[15] pred=[14],Locate,24Q1,Locate.csv
+FY22 的備抵呆帳覆蓋率在第幾頁？,NA,第 15 頁、第 43 頁,0,0.0,0,24Q1,14,empty_or_NA|locate_fallback_strict,Locate,24Q1,Locate.csv
+FY23 的 SME 放款在第幾頁可以看到？,FY23 的 SME 放款在第 15 頁可以看到。,第 16 頁,2,0.4,0,24Q1,15,|locate_any_overlap gold=[16] pred=[15],Locate,24Q1,Locate.csv
+國泰人壽初年度保費收入是出現在第幾頁？,21,第 21 頁,5,1.0,1,24Q1,21,|locate_any_overlap gold=[21] pred=[21],Locate,24Q1,Locate.csv
+國泰人壽初年度保費收入 (FYP) 顯示在哪裡？,國泰人壽初年度保費收入 (FYP) 顯示在左側的柱狀圖中。,第 22 頁,2,0.4,0,24Q1,21,|locate_fallback_strict,Locate,24Q1,Locate.csv
+國泰人壽初年度保費收入 (FYP) 中的投資型商品及利變型年金數據顯示在哪裡？,"[27.8, 14.9, 10.2]",第 22 頁,1,0.2,0,24Q1,21,"|locate_any_overlap gold=[22] pred=[2, 8, 9, 10, 14, 27]",Locate,24Q1,Locate.csv
+FY22 到 FY23 的新契約價值差距在哪一頁可以看到？,22,第 23 頁,1,0.2,0,24Q1,22,|locate_any_overlap gold=[23] pred=[22],Locate,24Q1,Locate.csv
+國泰人壽投資績效檢視中，避險後投資收益率位於哪一頁？,25,第 26 頁,1,0.2,0,24Q1,25,|locate_any_overlap gold=[26] pred=[25],Locate,24Q1,Locate.csv
+國泰人壽的外幣資產避險結構顯示在哪一頁？,26,第 26 頁,5,1.0,1,24Q1,26,|locate_any_overlap gold=[26] pred=[26],Locate,24Q1,Locate.csv

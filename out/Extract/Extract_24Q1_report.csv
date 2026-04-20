@@ -1,0 +1,20 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+國泰金控 1Q24 的稅後淨利為多少億元？,37.6 NT$BN,376,2,0.4,,24Q1,5,,Extract,24Q1,Extract.csv
+國泰證券 1Q24 的稅後淨利為多少億元？,687.3 NT$BN,9,1,0.2,,24Q1,28,,Extract,24Q1,Extract.csv
+國泰金控 1Q24 的 ROE 比率為多少 %？,NA,17.9,0,0.0,,24Q1,6,empty_or_NA,Extract,24Q1,Extract.csv
+國泰產險在大陸共有幾個據點？,"NA
+
+證據中未提供國泰產險在大陸的據點數量。",26,0,0.0,,24Q1,10,,Extract,24Q1,Extract.csv
+國泰人壽在越南共有幾個據點？,NA,148,0,0.0,,24Q1,27,empty_or_NA,Extract,24Q1,Extract.csv
+國泰世華銀行在 1Q24 的個人放款金額有多少億元？,"NA
+
+缺少 1Q24 的個人放款金額數據。",3475,0,0.0,,24Q1,12,,Extract,24Q1,Extract.csv
+國泰世華銀行在 9M23 的 Funding cost 比率為多少 %？,3.77%,1.46,1,0.2,,24Q1,23,,Extract,24Q1,Extract.csv
+國泰世華銀行在 1Q24 的 Interest spread 比率為多少 %？,1.75%,1.75,5,1.0,,24Q1,13,,Extract,24Q1,Extract.csv
+國泰世華銀行在 1Q23 的毛提存金額為多少億元？,NA,15,0,0.0,,24Q1,14,empty_or_NA,Extract,24Q1,Extract.csv
+國泰世華銀行在 FY23 的 SME 放款佔全行放款的幾 %？,14.5%,14.5,5,1.0,,24Q1,15,,Extract,24Q1,Extract.csv
+國泰世華銀行在 1Q23 的財富管理手續費淨收益的年成長率為多少 %？,NA，因為圖片中沒有提供 1Q23 的財富管理手續費淨收益數據。,-11.2,0,0.0,,24Q1,17,,Extract,24Q1,Extract.csv
+國泰人壽在 FY23 的「傳統型壽險－儲蓄型」總保費收入為多少億元？,465.6 NT$BN,1883,1,0.2,,24Q1,20,,Extract,24Q1,Extract.csv
+國泰人壽在 1Q22 的「健康及意外險」初年度等價保費收入為多少億元？,42.8 NT$BN,21,1,0.2,,24Q1,21,,Extract,24Q1,Extract.csv
+國泰人壽在 FY20 的損益兩平資產報酬率為多少 %？,3.15%,3.15,5,1.0,,24Q1,23,,Extract,24Q1,Extract.csv
+2023年底調整後淨值為多少億元？,16.3 十億元新台幣,6523,1,0.2,,24Q1,40,,Extract,24Q1,Extract.csv

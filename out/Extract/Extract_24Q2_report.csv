@@ -1,0 +1,18 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+國泰金控 1H24 的稅後淨利為多少億元？,NA,717,0,0.0,,24Q2,9,empty_or_NA,Extract,24Q2,Extract.csv
+國泰金控 1H24 的每股盈餘為多少元？,"34,102 新台幣",4.66,1,0.2,,24Q2,43,,Extract,24Q2,Extract.csv
+國泰產險 1H24 的稅後淨利為多少億元？,725.0 NT$BN,13,1,0.2,,24Q2,30,,Extract,24Q2,Extract.csv
+國泰投信 1H24 的 ROE 值為多少%？,3.30%,56.9,1,0.2,,24Q2,28,,Extract,24Q2,Extract.csv
+國泰金控 FY20 的普通股每股淨值為多少元？,53.4 NT$,60.8,1,0.2,,24Q2,9,,Extract,24Q2,Extract.csv
+國泰金控 1H24 的帳面淨值為多少億元？,NA,8906,0,0.0,,24Q2,9,empty_or_NA,Extract,24Q2,Extract.csv
+國泰世華銀行 1H24 各項放款金額為多少億元？,330.2 NT$BN,23400,1,0.2,,24Q2,17,,Extract,24Q2,Extract.csv
+國泰世華銀行在 1H24 期間，SEM 放款佔全行放款的比率為多少%？,NA,13.7,0,0.0,,24Q2,17,empty_or_NA,Extract,24Q2,Extract.csv
+國泰世華銀行 在 1H24 期間，Funding cost 的比率為多少%？,3.78%,1.54,1,0.2,,24Q2,25,,Extract,24Q2,Extract.csv
+國泰世華銀行在 1H24 期間，毛提存金額為多少億元？,NA,42,0,0.0,,24Q2,16,empty_or_NA,Extract,24Q2,Extract.csv
+國泰世華銀行在 1H23 期間，海外獲利為多少億元？,3.0 NT$BN,38,2,0.4,,24Q2,18,,Extract,24Q2,Extract.csv
+國泰世華銀行在 FY21 期間，聯貸手續費淨收益為多少億元？,14.0 NT$BN,6,1,0.2,,24Q2,19,,Extract,24Q2,Extract.csv
+國泰世華銀行在 FY22 期間，財富管理手續費淨收益的年成長率為多少%？,NA，因為圖片中沒有提供FY22的財富管理手續費淨收益數據。,-10.1,0,0.0,,24Q2,20,,Extract,24Q2,Extract.csv
+國泰人壽 FY22 的 VNB/FYP 比率為多少%？,20%,20,5,1.0,,24Q2,24,,Extract,24Q2,Extract.csv
+國泰人壽 1H24 的損益兩平資產報酬率為多少%？,3.78%,2.87,2,0.4,,24Q2,25,,Extract,24Q2,Extract.csv
+國泰人壽 FY23 的現金股利收入為多少億元？,19.7 NT$BN,197,1,0.2,,24Q2,29,,Extract,24Q2,Extract.csv
+在 1H24 期間，國泰人壽業務員通路的初年度保費收入佔比為多少%？,70.2%,70.2,5,1.0,,24Q2,31,,Extract,24Q2,Extract.csv

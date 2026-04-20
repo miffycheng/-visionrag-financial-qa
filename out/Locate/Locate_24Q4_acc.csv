@@ -1,0 +1,18 @@
+﻿question,gold_answer,pred_answer,acc,file,page,reason,quarter
+FY24 的帳面淨值在簡報的哪一頁、哪個區塊？,第 9 頁、第 29 頁,21,0,24Q4,21,"|locate_any_overlap gold=[9, 29] pred=[21]",24Q4
+FY24 的費用率資訊位於哪一頁哪一區？,第 31 頁,32,0,24Q4,32,|locate_any_overlap gold=[31] pred=[32],24Q4
+FY24 各保險項目的保費收入比例在哪一頁、哪個區塊？,第 33 頁,30,0,24Q4,30,|locate_any_overlap gold=[33] pred=[30],24Q4
+FY24 國外債券幣別分布在簡報中哪一頁、哪個區塊？,第 37 頁,37,1,24Q4,37,|locate_any_overlap gold=[37] pred=[37],24Q4
+文件中 ROE 的數據圖出現在簡報的哪一頁？,第 6 頁,32,0,24Q4,32,|locate_any_overlap gold=[6] pred=[32],24Q4
+9M24 的帳面淨值在簡報的哪一頁、哪個區塊？,第 7 頁、第 28 頁,10,0,24Q4,10,"|locate_any_overlap gold=[7, 28] pred=[10]",24Q4
+9M24 海外獲利占全行稅前盈餘的數據出現在第幾頁？,第 16 頁,"NA
+
+證據中未提供9M24 海外獲利占全行稅前盈餘的數據所在頁面的信息。",0,24Q4,32,|locate_fallback_strict,24Q4
+信用卡手續費淨收益在第幾頁的哪個圖表中？,第 17 頁,信用卡手續費淨收益在第19頁的圖表中。,0,24Q4,19,|locate_fallback_strict,24Q4
+傳統型壽險-儲蓄型的總保費收入在第幾頁可以看到？,第 20 頁,"NA
+
+缺少的期間/對象：第幾頁",0,24Q4,22,|locate_fallback_strict,24Q4
+9M24 的損益兩平資產報酬率是出現在第幾頁？,第 23 頁,"NA
+
+缺少 9M24 的損益兩平資產報酬率數據。",0,24Q4,25,|locate_fallback_strict,24Q4
+FY23 的負債成本（年資料）是出現在第幾頁？,第 23 頁,NA,0,24Q4,13,empty_or_NA|locate_fallback_strict,24Q4

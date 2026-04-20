@@ -1,0 +1,21 @@
+﻿question,gold_answer,pred_answer,acc,file,page,reason,quarter
+避險後投資收益率 (年資料)位於第幾頁？,第 25 頁,25,1,24Q3,25,|locate_any_overlap gold=[25] pred=[25],24Q3
+9M24 的費用率資訊位於哪一頁哪一區？,第 30 頁,34,0,24Q3,34,|locate_any_overlap gold=[30] pred=[34],24Q3
+9M24 各保險項目的保費收入比例在哪一頁、哪個區塊？,第 32 頁,20,0,24Q3,20,|locate_any_overlap gold=[32] pred=[20],24Q3
+9M24 的簽單費用率在哪簡報中的哪一頁哪一區？,第 34 頁,34,1,24Q3,34,|locate_any_overlap gold=[34] pred=[34],24Q3
+9M24 國外債券幣別分布在簡報中哪一頁、哪個區塊？,第 42 頁,42,1,24Q3,42,|locate_any_overlap gold=[42] pred=[42],24Q3
+文件中「主要子公司稅後淨利」的數據圖出現在簡報的哪一頁？,第 8 頁,6,0,24Q3,6,|locate_any_overlap gold=[8] pred=[6],24Q3
+國泰金控 1H24 的帳面淨值在簡報的哪一頁、哪個區塊？,第 9 頁,46,0,24Q3,46,|locate_any_overlap gold=[9] pred=[46],24Q3
+個人放款數據在哪一張圖表裡、第幾頁？,第 14 頁,[Extract] 國泰世華銀行放款與存款結構圖中顯示，個人放款數據在「放款結構」圖表中，第12頁。,0,24Q3,12,|locate_fallback_strict,24Q3
+1H24 海外獲利占全行稅前盈餘的數據出現在第幾頁？,第 18 頁,"NA
+
+缺少1H24的數據。",0,24Q3,16,|locate_fallback_strict,24Q3
+1H24 的損益兩平資產報酬率是出現在第幾頁？,第 25 頁,"NA
+
+缺少 1H24 的損益兩平資產報酬率數據。",0,24Q3,23,|locate_fallback_strict,24Q3
+FY19 的負債成本（年資料）是出現在第幾頁？,第 25 頁,"NA
+
+缺少 FY19 的負債成本（年資料）。",0,24Q3,23,|locate_fallback_strict,24Q3
+國泰人壽 1H24 的費用率資訊位於哪一頁哪一區？,第 32 頁,19,0,24Q3,19,|locate_any_overlap gold=[32] pred=[19],24Q3
+1H24 各保險項目的保費收入比例在哪一頁、哪個區塊？,第 34 頁,20,0,24Q3,20,|locate_any_overlap gold=[34] pred=[20],24Q3
+1H24 的簽單費用率在哪簡報中的哪一頁哪一區？,第 36 頁,34,0,24Q3,34,|locate_any_overlap gold=[36] pred=[34],24Q3

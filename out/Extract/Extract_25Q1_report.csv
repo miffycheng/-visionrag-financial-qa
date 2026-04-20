@@ -1,0 +1,19 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+FY24 國泰產險的稅後淨利為多少億元？,111.2 NT$BN,26,1,0.2,,25Q1,5,,Extract,25Q1,Extract.csv
+FY24 的普通股每股淨值是多少元？,52.8 NT$,54.3,2,0.4,,25Q1,7,,Extract,25Q1,Extract.csv
+FY21海外獲利金額為多少億元？,20.0 NT$BN,91,1,0.2,,25Q1,27,,Extract,25Q1,Extract.csv
+請列出 FY24 手續費淨收益各構成項目的金額 單位：NT$BN,"FY24 手續費淨收益各構成項目的金額如下：
+
+- 其他: 1.9 NT$BN
+- 聯貸: 0.6 NT$BN
+- 外匯管理: 0.01 NT$BN
+- 財富管理: 16.0 NT$BN
+- 信用卡: 9.3 NT$BN",信用卡 9.3、財富管理 16.0、外匯管理 0.01、聯貸 0.6、其他 1.9,5,1.0,,25Q1,17,,Extract,25Q1,Extract.csv
+FY20 的負債成本是多少%？,3.79%,3.83,3,0.6,,25Q1,23,,Extract,25Q1,Extract.csv
+FY24 的損益兩平資產報酬率為多少%？,3.01%,2.83,3,0.6,,25Q1,23,,Extract,25Q1,Extract.csv
+請列出 1Q21～1Q25 的避險後投資收益率數值。,"6.31%, 4.74%, 2.69%, 4.39%, 4.01%","1Q21:6.31%, 1Q22:4.74%, 1Q23:2.69%, 1Q24:4.39%,1Q25:4.01%",5,1.0,,25Q1,25,,Extract,25Q1,Extract.csv
+1Q25 的外幣資產避險成本為多少%？,0.80%,0.80,5,1.0,,25Q1,26,,Extract,25Q1,Extract.csv
+1Q25 的 25 個月續約率是多少%？,97.7%,95.5,3,0.6,,25Q1,30,,Extract,25Q1,Extract.csv
+FY24 的水險保費收入為多少億元？,37.8 NT$BN,15,1,0.2,,25Q1,32,,Extract,25Q1,Extract.csv
+FY24 的水險保費收入佔比為多少%？,NA,3.9,0,0.0,,25Q1,32,empty_or_NA,Extract,25Q1,Extract.csv
+2024 年新契約價值為多少億元？,33.8 十億元新台幣,348,1,0.2,,25Q1,42,,Extract,25Q1,Extract.csv

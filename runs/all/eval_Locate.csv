@@ -1,0 +1,101 @@
+﻿question,pred_answer,gold_answer,score,file,page,task,reason,score_norm
+文件中「每股盈餘」的數據圖出現在簡報的哪一頁？,53,第 5 頁、第 57 頁,0,24Q1,53.0,Locate,locate_match gold=5 pred=53,0.0
+SME 放款的佔比數據顯示在哪裡？,NA,第 15 頁,0,24Q2,17.0,Auto,empty_or_NA,0.0
+海外獲利占全行稅前盈餘的數據出現在第幾頁？,NA,第 16 頁,0,25Q1,16.0,Auto,empty_or_NA,0.0
+財富管理手續費淨收益在第幾頁的哪個圖表中？,NA,第 17 頁,0,24Q2,20.0,Auto,empty_or_NA,0.0
+投資型商品及利變型年金的總保費收入在第幾頁可以看到？,NA,第 20 頁,0,25Q1,20.0,Auto,empty_or_NA,0.0
+FY24 的損益兩平資產報酬率是出現在第幾頁？,NA,第 23 頁,0,25Q1,23.0,Auto,empty_or_NA,0.0
+外幣資產避險結構圖位於第幾頁？,26,第 26 頁、第 49 頁,1,24Q1,26.0,Locate,locate_match gold=26 pred=26,1.0
+1Q25 的費用率資訊位於哪一頁哪一區？,1,第 30 頁,0,25Q1,1.0,Locate,locate_match gold=30 pred=1,0.0
+1Q25 各保險項目的保費收入比例在哪一頁、哪個區塊？,32,第 32 頁,1,25Q1,32.0,Locate,locate_match gold=32 pred=32,1.0
+有效契約價值變動的各項構成項目出現在報告的哪一頁？,41,第 41 頁,1,24Q1,41.0,Locate,locate_match gold=41 pred=41,1.0
+FY24 的帳面淨值在簡報的哪一頁、哪個區塊？,40,第 9 頁、第 29 頁,0,25Q1,40.0,Locate,locate_match gold=9 pred=40,0.0
+FY24 的費用率資訊位於哪一頁哪一區？,40,第 31 頁,0,24Q4,40.0,Locate,locate_match gold=31 pred=40,0.0
+FY24 各保險項目的保費收入比例在哪一頁、哪個區塊？,32,第 33 頁,0,24Q1,32.0,Locate,locate_match gold=33 pred=32,0.0
+FY24 國外債券幣別分布在簡報中哪一頁、哪個區塊？,37,第 37 頁,1,24Q4,37.0,Locate,locate_match gold=37 pred=37,1.0
+文件中 ROE 的數據圖出現在簡報的哪一頁？,1,第 6 頁,0,25Q1,1.0,Locate,locate_match gold=6 pred=1,0.0
+9M24 的帳面淨值在簡報的哪一頁、哪個區塊？,40,第 7 頁、第 28 頁,0,25Q1,40.0,Locate,locate_match gold=7 pred=40,0.0
+9M24 海外獲利占全行稅前盈餘的數據出現在第幾頁？,NA,第 16 頁,0,24Q3,16.0,Auto,empty_or_NA,0.0
+信用卡手續費淨收益在第幾頁的哪個圖表中？,NA,第 17 頁,0,24Q3,17.0,Auto,empty_or_NA,0.0
+傳統型壽險-儲蓄型的總保費收入在第幾頁可以看到？,NA,第 20 頁,0,24Q4,22.0,Auto,empty_or_NA,0.0
+9M24 的損益兩平資產報酬率是出現在第幾頁？,NA,第 23 頁,0,25Q1,23.0,Auto,empty_or_NA,0.0
+FY23 的負債成本（年資料）是出現在第幾頁？,NA,第 23 頁,0,25Q1,23.0,Auto,empty_or_NA,0.0
+避險後投資收益率 (年資料)位於第幾頁？,27,第 25 頁,0,24Q2,27.0,Locate,locate_match gold=25 pred=27,0.0
+9M24 的費用率資訊位於哪一頁哪一區？,30,第 30 頁,1,24Q3,30.0,Locate,locate_match gold=30 pred=30,1.0
+9M24 各保險項目的保費收入比例在哪一頁、哪個區塊？,20,第 32 頁,0,24Q3,20.0,Locate,locate_match gold=32 pred=20,0.0
+9M24 的簽單費用率在哪簡報中的哪一頁哪一區？,30,第 34 頁,0,24Q3,30.0,Locate,locate_match gold=34 pred=30,0.0
+9M24 國外債券幣別分布在簡報中哪一頁、哪個區塊？,42,第 42 頁,1,24Q3,42.0,Locate,locate_match gold=42 pred=42,1.0
+文件中「主要子公司稅後淨利」的數據圖出現在簡報的哪一頁？,40,第 8 頁,0,24Q1,40.0,Locate,locate_match gold=8 pred=40,0.0
+國泰金控 1H24 的帳面淨值在簡報的哪一頁、哪個區塊？,1,第 9 頁,0,24Q1,1.0,Locate,locate_match gold=9 pred=1,0.0
+個人放款數據在哪一張圖表裡、第幾頁？,NA,第 14 頁,0,24Q3,12.0,Auto,empty_or_NA,0.0
+1H24 海外獲利占全行稅前盈餘的數據出現在第幾頁？,NA,第 18 頁,0,25Q1,16.0,Auto,empty_or_NA,0.0
+1H24 的損益兩平資產報酬率是出現在第幾頁？,NA,第 25 頁,0,25Q1,23.0,Auto,empty_or_NA,0.0
+FY19 的負債成本（年資料）是出現在第幾頁？,NA,第 25 頁,0,25Q1,23.0,Auto,empty_or_NA,0.0
+國泰人壽 1H24 的費用率資訊位於哪一頁哪一區？,30,第 32 頁,0,25Q1,30.0,Locate,locate_match gold=32 pred=30,0.0
+1H24 各保險項目的保費收入比例在哪一頁、哪個區塊？,32,第 34 頁,0,24Q1,32.0,Locate,locate_match gold=34 pred=32,0.0
+1H24 的簽單費用率在哪簡報中的哪一頁哪一區？,34,第 36 頁,0,24Q3,34.0,Locate,locate_match gold=36 pred=34,0.0
+1H24 國外債券幣別分布在簡報中哪一頁、哪個區塊？,42,第 39 頁,0,24Q3,42.0,Locate,locate_match gold=39 pred=42,0.0
+文件中「國泰金控的獲利表現」，是在簡報中的哪一頁？,1,第 5 頁,0,24Q4,1.0,Locate,locate_match gold=5 pred=1,0.0
+國泰金控的 ROE 數據圖出現在簡報的哪一頁？,1,第 6 頁,0,25Q1,1.0,Locate,locate_match gold=6 pred=1,0.0
+國泰世華銀行海外獲利占全行稅前盈餘的數據出現在第幾頁？,NA,第 16 頁,0,25Q1,16.0,Auto,empty_or_NA,0.0
+國泰世華銀行 SME 放款的佔比數據顯示在哪裡？,NA,第 15 頁,0,24Q2,17.0,Auto,empty_or_NA,0.0
+國泰世華銀行的財富管理手續費淨收益的數據表在哪一頁？,17,第 18 頁,0,25Q1,17.0,Locate,locate_match gold=18 pred=17,0.0
+國泰人壽初年度等價保費收入（FYPE）數據圖在簡報中的哪一頁？,21,第 21 頁,1,24Q3,21.0,Locate,locate_match gold=21 pred=21,1.0
+國泰人壽各年的新契約價值數據表在簡報中的哪一頁？,22,第 22 頁,1,25Q1,22.0,Locate,locate_match gold=22 pred=22,1.0
+國泰人壽 1Q24 的資產配置出現在簡報的哪一頁？,24,第 24 頁,1,24Q1,24.0,Locate,locate_match gold=24 pred=24,1.0
+國泰人壽 1Q24 的外幣資產避險結構數據圖位於第幾頁哪一區？,26,第 26 頁,1,24Q1,26.0,Locate,locate_match gold=26 pred=26,1.0
+2022 及 2023 年台幣帳戶有效契約投資報酬率比較數據位於簡報中的哪一頁？,37,第 37 頁,1,24Q1,37.0,Locate,locate_match gold=37 pred=37,1.0
+2023 年底調整後淨值的數據，是在簡報中的哪一頁？,40,第 40 頁,1,24Q1,40.0,Locate,locate_match gold=40 pred=40,1.0
+文件中國泰金控獲利表現的稅後淨利在哪一頁？,46,第 7 頁,0,24Q3,46.0,Locate,locate_match gold=7 pred=46,0.0
+主要子公司稅後淨利出現在簡報的哪一頁？,6,第 7 頁,0,25Q1,6.0,Locate,locate_match gold=7 pred=6,0.0
+普通股每股淨值的數據圖出現在簡報的哪一頁？,9,第 8 頁,0,24Q2,9.0,Locate,locate_match gold=8 pred=9,0.0
+國泰金控在東南亞市場營運現況顯示在哪裡？,國泰金控在東南亞市場的營運現況顯示在越南、柬埔寨和新加坡等地區。此信息來自於 [E1] (24Q4_doc) p11 的摘要。,第 10 頁,1,24Q4,11.0,Auto,,0.2
+國泰世華銀行的存款結構數據在哪裡？,NA,第 13 頁,0,24Q3,12.0,Auto,empty_or_NA,0.0
+國泰世華銀行淨利差在哪一頁？,15,第 14 頁,0,24Q2,15.0,Locate,locate_match gold=14 pred=15,0.0
+國泰世華銀行資產品質逾放比及備抵呆帳覆蓋率出現在第幾頁？,NA,第 15 頁,0,24Q2,16.0,Auto,empty_or_NA,0.0
+FY22 的備抵呆帳覆蓋率在第幾頁？,NA,第 15 頁、第 43 頁,0,24Q4,16.0,Auto,empty_or_NA,0.0
+FY23 的 SME 放款在第幾頁可以看到？,NA,第 16 頁,0,24Q4,17.0,Auto,empty_or_NA,0.0
+國泰人壽初年度保費收入是出現在第幾頁？,NA,第 21 頁,0,24Q1,21.0,Auto,empty_or_NA,0.0
+國泰人壽初年度保費收入 (FYP) 顯示在哪裡？,國泰人壽初年度保費收入 (FYP) 顯示在 (24Q1_doc) p21 的圖表中。,第 22 頁,3,24Q1,21.0,Auto,,0.6
+國泰人壽初年度保費收入 (FYP) 中的投資型商品及利變型年金數據顯示在哪裡？,NA,第 22 頁,0,25Q1,21.0,Auto,empty_or_NA,0.0
+FY22 到 FY23 的新契約價值差距在哪一頁可以看到？,42,第 23 頁,0,24Q1,42.0,Locate,locate_match gold=23 pred=42,0.0
+國泰人壽投資績效檢視中，避險後投資收益率位於哪一頁？,27,第 26 頁,0,24Q2,27.0,Locate,locate_match gold=26 pred=27,0.0
+國泰人壽的外幣資產避險結構顯示在哪一頁？,26,第 26 頁,1,24Q1,26.0,Locate,locate_match gold=26 pred=26,1.0
+國泰世華銀行的綜合損益表在哪一頁可以看到？,48,第 43 頁,0,24Q4,48.0,Locate,locate_match gold=43 pred=48,0.0
+國泰產險的綜合損益表在哪一頁可以看到？,60,第 44 頁,0,25Q1,60.0,Locate,locate_match gold=44 pred=60,0.0
+每股盈餘的數據圖出現在簡報的哪一頁？,53,第 5 頁,0,24Q1,53.0,Locate,locate_match gold=5 pred=53,0.0
+稅後淨利的數據圖出現在簡報的哪一頁？,40,第 5 頁,0,24Q1,40.0,Locate,locate_match gold=5 pred=40,0.0
+國泰金控主要子公司稅後淨利圖表顯示在哪裡？,NA,第 6 頁,0,24Q3,46.0,Auto,empty_or_NA,0.0
+國泰金控帳面淨值與每股淨值圖表顯示在哪裡？,NA,第 7 頁,0,24Q4,9.0,Auto,empty_or_NA,0.0
+國泰金控在東南亞市場營運現況的表格在哪一頁？,9,第 9 頁,1,24Q1,9.0,Locate,locate_match gold=9 pred=9,1.0
+國泰世華銀行的放款結構顯示在哪裡？,NA,第 12 頁,0,24Q3,12.0,Auto,empty_or_NA,0.0
+國泰世華銀行資產品質逾放比及備抵呆帳覆蓋率在哪一頁？,14,第 14 頁,1,24Q3,14.0,Locate,locate_match gold=14 pred=14,1.0
+傳統型壽險保障型的總保費收入在第幾頁可以看到？,NA,第 20 頁,0,24Q1,20.0,Auto,empty_or_NA,0.0
+國泰人壽新契約價值顯示在哪裡？,NA,第 22 頁,0,25Q1,22.0,Auto,empty_or_NA,0.0
+國泰人壽歷年負債成本與損益兩平資產報酬率中，負債成本(年資料)位於第幾頁？,25,第 23 頁,0,24Q4,25.0,Locate,locate_match gold=23 pred=25,0.0
+避險前經常性投資收益率出現在哪一頁？,26,第 26 頁,1,24Q1,26.0,Locate,locate_match gold=26 pred=26,1.0
+9M23 各保險項目的保費收入比例在哪一頁、哪個區塊？,32,第 32 頁,1,24Q1,32.0,Locate,locate_match gold=32 pred=32,1.0
+國泰人壽國外債券投資幣別與信評分布出現在報告的哪一頁？,42,第 37 頁,0,24Q3,42.0,Locate,locate_match gold=37 pred=42,0.0
+文件中「稅後淨利」的數據圖出現在簡報的哪一頁？,40,第 5 頁,0,24Q1,40.0,Locate,locate_match gold=5 pred=40,0.0
+1H23 的存款結構顯示在哪裡？,NA,第 12 頁,0,24Q3,12.0,Auto,empty_or_NA,0.0
+1H23 的放款結構顯示在哪裡？,NA,第 12 頁,0,24Q3,12.0,Auto,empty_or_NA,0.0
+外幣放款的佔比數據顯示在哪裡？,NA,第 15 頁,0,24Q2,17.0,Auto,empty_or_NA,0.0
+海外獲利的數據出現在第幾頁？,NA,第 16 頁,0,24Q2,3.0,Auto,empty_or_NA,0.0
+手續費淨收益結構在第幾頁？,NA,第 17 頁,0,25Q1,17.0,Auto,empty_or_NA,0.0
+國泰人壽初年度保費收入的投資型商品及利變型年金數據是出現在第幾頁？,NA,第 21 頁,0,25Q1,21.0,Auto,empty_or_NA,0.0
+1H23 的避險後投資收益率顯示在哪裡？,NA,第 25 頁,0,24Q1,25.0,Auto,empty_or_NA,0.0
+FY22 的避險後投資收益率顯示在哪裡？,NA,第 25 頁,0,24Q1,25.0,Auto,empty_or_NA,0.0
+各年度的避險前經常性投資收益率位於第幾頁？,26,第 26 頁,1,24Q1,26.0,Locate,locate_match gold=26 pred=26,1.0
+國泰人壽現金股利收入位於哪一頁？,28,第 27 頁,0,24Q4,28.0,Locate,locate_match gold=27 pred=28,0.0
+金融資產未實現損益餘額在哪一頁？,28,第 28 頁,1,24Q1,28.0,Locate,locate_match gold=28 pred=28,1.0
+1H23 的自留綜合率顯示在哪一頁？,34,第 34 頁,1,24Q3,34.0,Locate,locate_match gold=34 pred=34,1.0
+國外債券信評分布出現在報告的哪一頁？,42,第 37 頁,0,24Q3,42.0,Locate,locate_match gold=37 pred=42,0.0
+1Q23 的放款結構顯示在哪裡？,NA,第 12 頁,0,24Q3,12.0,Auto,empty_or_NA,0.0
+FY22 的損益兩平資產報酬率是出現在第幾頁？,NA,第 23 頁,0,25Q1,23.0,Auto,empty_or_NA,0.0
+1Q23 的避險後投資收益率顯示在哪裡？,NA,第 25 頁,0,24Q1,25.0,Auto,empty_or_NA,0.0
+1Q23 各保險項目的保費收入比例在哪一頁、哪個區塊？,32,第 32 頁,1,24Q1,32.0,Locate,locate_match gold=32 pred=32,1.0
+1Q23 的簽單綜合率顯示在哪一頁？,34,第 34 頁、第56頁,1,24Q3,34.0,Locate,locate_match gold=34 pred=34,1.0
+調整後淨值差異說明出現在報告的哪一頁？,40,第 40 頁,1,25Q1,40.0,Locate,locate_match gold=40 pred=40,1.0
+國泰金控 FY24 的帳面淨值在簡報的哪一頁、哪個區塊？,57,第 8 頁,0,25Q1,57.0,Locate,locate_match gold=8 pred=57,0.0
+國泰金控在東南亞市場的營運現況在簡報的哪一頁？,9,第 10 頁,0,24Q1,9.0,Locate,locate_match gold=10 pred=9,0.0
+國泰世華銀行的活存定期放款結構數據圖在簡報的哪一頁？,12,第 13 頁,0,24Q3,12.0,Locate,locate_match gold=13 pred=12,0.0

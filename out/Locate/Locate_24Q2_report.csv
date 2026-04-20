@@ -1,0 +1,30 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+9M24 國外債券幣別分布在簡報中哪一頁、哪個區塊？,39,第 42 頁,1,0.2,0,24Q2,39,|locate_any_overlap gold=[42] pred=[39],Locate,24Q2,Locate.csv
+文件中「主要子公司稅後淨利」的數據圖出現在簡報的哪一頁？,8,第 8 頁,5,1.0,1,24Q2,8,|locate_any_overlap gold=[8] pred=[8],Locate,24Q2,Locate.csv
+國泰金控 1H24 的帳面淨值在簡報的哪一頁、哪個區塊？,44,第 9 頁,1,0.2,0,24Q2,44,|locate_any_overlap gold=[9] pred=[44],Locate,24Q2,Locate.csv
+個人放款數據在哪一張圖表裡、第幾頁？,個人放款數據在「放款結構」圖表裡，第14頁。,第 14 頁,5,1.0,0,24Q2,14,|locate_fallback_strict,Locate,24Q2,Locate.csv
+1H24 海外獲利占全行稅前盈餘的數據出現在第幾頁？,"NA
+
+缺少1H24的數據。",第 18 頁,0,0.0,0,24Q2,18,|locate_fallback_strict,Locate,24Q2,Locate.csv
+1H24 的損益兩平資產報酬率是出現在第幾頁？,"NA
+
+缺少 1H24 的損益兩平資產報酬率數據。",第 25 頁,0,0.0,0,24Q2,25,|locate_fallback_strict,Locate,24Q2,Locate.csv
+FY19 的負債成本（年資料）是出現在第幾頁？,NA,第 25 頁,0,0.0,0,24Q2,28,empty_or_NA|locate_fallback_strict,Locate,24Q2,Locate.csv
+國泰人壽 1H24 的費用率資訊位於哪一頁哪一區？,28,第 32 頁,1,0.2,0,24Q2,28,|locate_any_overlap gold=[32] pred=[28],Locate,24Q2,Locate.csv
+1H24 各保險項目的保費收入比例在哪一頁、哪個區塊？,34,第 34 頁,5,1.0,1,24Q2,34,|locate_any_overlap gold=[34] pred=[34],Locate,24Q2,Locate.csv
+1H24 的簽單費用率在哪簡報中的哪一頁哪一區？,36,第 36 頁,5,1.0,1,24Q2,36,|locate_any_overlap gold=[36] pred=[36],Locate,24Q2,Locate.csv
+1H24 國外債券幣別分布在簡報中哪一頁、哪個區塊？,39,第 39 頁,5,1.0,1,24Q2,39,|locate_any_overlap gold=[39] pred=[39],Locate,24Q2,Locate.csv
+文件中「國泰金控的獲利表現」，是在簡報中的哪一頁？,45,第 5 頁,1,0.2,0,24Q2,45,|locate_any_overlap gold=[5] pred=[45],Locate,24Q2,Locate.csv
+國泰金控的 ROE 數據圖出現在簡報的哪一頁？,8,第 6 頁,1,0.2,0,24Q2,8,|locate_any_overlap gold=[6] pred=[8],Locate,24Q2,Locate.csv
+國泰世華銀行海外獲利占全行稅前盈餘的數據出現在第幾頁？,此圖展示了國泰世華銀行海外獲利的變化情況，包括海外獲利佔全行稅前盈餘的比例，期間為FY19至FY23，單位為百分比和新臺幣十億元。頁碼為18。,第 16 頁,1,0.2,0,24Q2,18,|locate_fallback_strict,Locate,24Q2,Locate.csv
+國泰世華銀行 SME 放款的佔比數據顯示在哪裡？,國泰世華銀行 SME 放款的佔比數據顯示在頁碼 17 的資料中，佔全行放款比例從 14.1% 升至 13.7%。,第 15 頁,2,0.4,0,24Q2,17,"|locate_any_overlap gold=[15] pred=[1, 7, 13, 14, 17]",Locate,24Q2,Locate.csv
+國泰世華銀行的財富管理手續費淨收益的數據表在哪一頁？,20,第 18 頁,1,0.2,0,24Q2,20,|locate_any_overlap gold=[18] pred=[20],Locate,24Q2,Locate.csv
+國泰人壽初年度等價保費收入（FYPE）數據圖在簡報中的哪一頁？,23,第 21 頁,1,0.2,0,24Q2,23,|locate_any_overlap gold=[21] pred=[23],Locate,24Q2,Locate.csv
+國泰人壽各年的新契約價值數據表在簡報中的哪一頁？,24,第 22 頁,1,0.2,0,24Q2,24,|locate_any_overlap gold=[22] pred=[24],Locate,24Q2,Locate.csv
+國泰人壽 1Q24 的資產配置出現在簡報的哪一頁？,26,第 24 頁,1,0.2,0,24Q2,26,|locate_any_overlap gold=[24] pred=[26],Locate,24Q2,Locate.csv
+國泰人壽 1Q24 的外幣資產避險結構數據圖位於第幾頁哪一區？,28,第 26 頁,1,0.2,0,24Q2,28,|locate_any_overlap gold=[26] pred=[28],Locate,24Q2,Locate.csv
+2022 及 2023 年台幣帳戶有效契約投資報酬率比較數據位於簡報中的哪一頁？,24,第 37 頁,1,0.2,0,24Q2,24,|locate_any_overlap gold=[37] pred=[24],Locate,24Q2,Locate.csv
+2023 年底調整後淨值的數據，是在簡報中的哪一頁？,20,第 40 頁,1,0.2,0,24Q2,20,|locate_any_overlap gold=[40] pred=[20],Locate,24Q2,Locate.csv
+文件中國泰金控獲利表現的稅後淨利在哪一頁？,8,第 7 頁,1,0.2,0,24Q2,8,|locate_any_overlap gold=[7] pred=[8],Locate,24Q2,Locate.csv
+主要子公司稅後淨利出現在簡報的哪一頁？,8,第 7 頁,1,0.2,0,24Q2,8,|locate_any_overlap gold=[7] pred=[8],Locate,24Q2,Locate.csv
+普通股每股淨值的數據圖出現在簡報的哪一頁？,9,第 8 頁,1,0.2,0,24Q2,9,|locate_any_overlap gold=[8] pred=[9],Locate,24Q2,Locate.csv

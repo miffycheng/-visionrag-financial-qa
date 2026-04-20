@@ -1,0 +1,9 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+2025 年第一季的稅後淨利與去年同期相比成長多少億元？,NA，該圖表中未提供2025年第一季的稅後淨利數據。,-54,0,0.0,,25Q1,24,,Compare,25Q1,Compare.csv
+FY24 的外幣放款相較 FY23 成長了多少億元？,FY24 的外幣放款相較 FY23 成長了 6.3 億元。,673,2,0.4,,25Q1,15,,Compare,25Q1,Compare.csv
+2025 年第一季的海外獲利較去年同期成長了多少 ％？,104%,104,5,1.0,,25Q1,16,,Compare,25Q1,Compare.csv
+1Q25 與 1Q24 相比，手續費淨收益總額成長了多少 ％？,1Q25 與 1Q24 相比，手續費淨收益總額成長了 46.1%。,33,1,0.2,,25Q1,18,,Compare,25Q1,Compare.csv
+1Q25 相比 1Q24，總保費收入成長了多少 ％？,NA，因為圖表中沒有提供總保費收入的數據。,24,0,0.0,,25Q1,29,,Compare,25Q1,Compare.csv
+新契約價值在 1Q25 較 1Q24 成長多少 %？,9%,9,5,1.0,,25Q1,22,,Compare,25Q1,Compare.csv
+1Q23 與 1Q25 的避險後投資收益率相比，哪一季表現較好？,1Q23 的避險後投資收益率為 2.69%，而 1Q25 的避險後投資收益率為 4.01%。因此，1Q25 表現較好。,1Q25,5,1.0,,25Q1,25,,Compare,25Q1,Compare.csv
+1Q25 與 1Q24 的「避險前經常性投資收益率」相差多少個百分點？,1Q25 與 1Q24 的「避險前經常性投資收益率」相差 0.17 個百分點。,0.17,5,1.0,,25Q1,26,,Compare,25Q1,Compare.csv

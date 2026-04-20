@@ -1,0 +1,29 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+國泰金控從 FY20 到 FY24，哪一年（或季度）的帳面淨值最高？,[NA] 缺少FY24的具体数值。,FY21,0,0.0,,24Q4,9,,Rank,24Q4,Rank.csv
+FY20～FY24 中 SME 放款金額最高的是哪一年？,FY20～FY24 中 SME 放款金額最高的是 FY24，金額為 335.2 NT$BN。,FY24,5,1.0,,24Q4,17,,Rank,24Q4,Rank.csv
+從 FY20 到 FY24 的五年間，哪一年財富管理手續費淨收益最高？,NA。图片中没有提供FY20到FY24的具体数值，只有年增长率。,FY24,0,0.0,,24Q4,20,,Rank,24Q4,Rank.csv
+從 FY20 到 FY24 的五年間，哪一年財富管理手續費淨收益最低？,NA。图片中没有提供FY20到FY24期间的年成长率数据，因此无法确定哪一年财富管理手续费净收益最低。,FY20,0,0.0,,24Q4,20,,Rank,24Q4,Rank.csv
+哪一年「健康及意外險」的總保費收入最低？,NA。图片中没有提供“健康及意外险”的具体数值，因此无法确定哪一年的总保费收入最低。,FY14,0,0.0,,24Q4,22,,Rank,24Q4,Rank.csv
+哪一年「傳統型壽險-儲蓄型」的總保費收入最高？,NA。缺少「傳統型壽險-儲蓄型」的總保費收入數據。,FY16,0,0.0,,24Q4,22,,Rank,24Q4,Rank.csv
+哪一年「傳統型壽險-儲蓄型」的總保費收入最低？,NA。缺少「傳統型壽險-儲蓄型」的總保費收入數據。,FY23,0,0.0,,24Q4,22,,Rank,24Q4,Rank.csv
+FY19～FY24 之中，哪一年負債成本最低？,NA。图片中没有提供具体的FY19至FY24每年负债成本的具体数值，仅提供了负债成本的范围和趋势。,FY22,0,0.0,,24Q4,25,,Rank,24Q4,Rank.csv
+請依照 FY24 各資產報酬率從高到低排序前三名。,NA，因為圖片中未提供FY24各資產報酬率的具體數據。,國內股票 > 國外股票 > 國內債券,0,0.0,,24Q4,25,,Rank,24Q4,Rank.csv
+請依照避險後投資收益率的高低排序 FY20～FY24 各年資料。,[NA] 缺少FY20至FY24各年的避險後投資收益率数值。,FY21 > FY20 > FY24 > FY22 > FY23,0,0.0,,24Q4,27,,Rank,24Q4,Rank.csv
+在 FY24 的「外幣資產避險結構」中，各項目依占比由高到低排序為何？,"在 FY24 的「外幣資產避險結構」中，各項目依占比由高到低排序如下：
+
+1. Currency swap & NDF - 65%
+2. Proxy & open - 25%
+3. FVOCI & FVTPL (overlay) - 10%
+
+頁碼：38
+
+結論：Currency swap & NDF 占比最高，其次為 Proxy & open，FVOCI & FVTPL (overlay) 最低。",Currency swap & NDF > Proxy & open > FVOCI & FVTPL overlay,5,1.0,,24Q4,38,,Rank,24Q4,Rank.csv
+國泰金控從 FY20 到 9M24，哪一年（或季度）的帳面淨值最高？,"NA
+
+缺資訊：無法確定9M24的帳面淨值。",9M24,0,0.0,,24Q4,9,,Rank,24Q4,Rank.csv
+國泰金控從 FY20 到 9M24，哪一年（或季度）的帳面淨值最低？,NA。缺少FY24的帳面淨值數據。,FY22,0,0.0,,24Q4,9,,Rank,24Q4,Rank.csv
+哪一季的資產平均收益率（Avg. rate of interest-earning assets）最低？,NA。图片中没有提供资产平均收益率的具体数值，仅提供了负债成本和损益两平资产报酬率的数据。,1Q22,0,0.0,,24Q4,25,,Rank,24Q4,Rank.csv
+FY20～9M24 中外幣放款金額最高的是哪一年？,"NA
+
+缺資訊：無法確定FY20～9M24中外幣放款金額最高的年份，因為圖片中僅提供了FY20至FY24的數據。",9M24,0,0.0,,24Q4,17,,Rank,24Q4,Rank.csv
+FY20～9M24 中外幣放款金額最低的是哪一年？,NA。图片中没有提供FY20至9M24的具体数据，仅提供了FY20至FY24的数据。,FY23,0,0.0,,24Q4,17,,Rank,24Q4,Rank.csv

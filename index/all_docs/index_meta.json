@@ -1,0 +1,11 @@
+{
+  "dim": 1024,
+  "parts": [
+    "./index/24Q1",
+    "./index/24Q2",
+    "./index/24Q3",
+    "./index/24Q4",
+    "./index/25Q1"
+  ],
+  "rows": 260
+}

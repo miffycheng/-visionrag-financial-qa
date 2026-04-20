@@ -1,0 +1,11 @@
+﻿question,pred_answer,gold_answer,judge_score,judge_score_norm,acc,file,page,reason,run_prefix,quarter,ref_srcfile
+從 FY22 到 FY24，國泰金控的稅後淨利呈現什麼趨勢？,從 FY22 到 FY24，國泰金控的稅後淨利呈現上升趨勢，由38.0億元增長至111.2億元，增長了116%。,上升,5,1.0,,25Q1,5,,Trend,25Q1,Trend.csv
+從 FY22 到 FY24，每股淨值呈現什麼趨勢？,從 FY22 到 FY24，每股淨值呈現上升趨勢。,上升,5,1.0,,25Q1,7,,Trend,25Q1,Trend.csv
+Funding cost 從 FY21 到 FY24 呈現什麼趨勢？,Funding cost 從 FY21 到 FY24 呈現下降趨勢。,先下後上再略為下滑,2,0.4,,25Q1,23,,Trend,25Q1,Trend.csv
+SME 放款金額從 FY21 到 1Q25 是否逐年穩定上升？,是的，SME放款金額從FY21到1Q25逐年穩定上升。,逐步成長,5,1.0,,25Q1,15,,Trend,25Q1,Trend.csv
+海外獲利佔比在 FY20 至 FY23 呈現什麼趨勢？,NA，因為圖片中沒有提供FY20至FY23的數據。,下滑,0,0.0,,25Q1,27,,Trend,25Q1,Trend.csv
+FY22 到 FY24 的信用卡手續費淨收益呈現什麼趨勢？,NA，因為圖片中沒有提供信用卡手續費淨收益的數據。,上升,0,0.0,,25Q1,18,,Trend,25Q1,Trend.csv
+FY22～FY24 傳統型壽險－保障型的收入有什麼變化？,FY22～FY24 傳統型壽險－保障型的收入有 12.7% 的增長。,上升,4,0.8,,25Q1,20,,Trend,25Q1,Trend.csv
+從 FY21 到 FY24，VNB/FYP 的變化趨勢為何？,NA，因為圖片中沒有提供FY21到FY24的VNB/FYP數據。,先升後降,0,0.0,,25Q1,22,,Trend,25Q1,Trend.csv
+損益兩平資產報酬率從 FY22 到 1Q25 呈現什麼趨勢？,損益兩平資產報酬率從 FY22 到 1Q25 呈現先下降後上升的趨勢。,先跌後升,5,1.0,,25Q1,23,,Trend,25Q1,Trend.csv
+請說明 FY20～FY24 避險後投資收益率的變化趨勢。,FY20至FY24避險後投資收益率呈現下降趨勢。,先升後降略回升,2,0.4,,25Q1,25,,Trend,25Q1,Trend.csv

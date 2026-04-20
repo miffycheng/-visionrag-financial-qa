@@ -1,0 +1,17 @@
+﻿question,gold_answer,pred_answer,acc,file,page,reason,quarter
+文件中「每股盈餘」的數據圖出現在簡報的哪一頁？,第 5 頁、第 57 頁,57,1,25Q1,57,"|locate_any_overlap gold=[5, 57] pred=[57]",25Q1
+SME 放款的佔比數據顯示在哪裡？,第 15 頁,SME 放款的佔比數據顯示在 FY21 至 1Q25 的各年度中，佔全行放款的比例分別為 15.3%、15.3%、14.5%、12.8% 和 12.6%。,1,25Q1,15,"|locate_any_overlap gold=[15] pred=[3, 5, 6, 8, 12, 14, 15]",25Q1
+海外獲利占全行稅前盈餘的數據出現在第幾頁？,第 16 頁,"NA
+
+缺少的期間/對象：FY20, FY21, FY22, FY23, FY24",0,25Q1,16,|locate_fallback_strict,25Q1
+財富管理手續費淨收益在第幾頁的哪個圖表中？,第 17 頁,[Extract] 財富管理手續費淨收益在第17頁的左側圖表中。,0,25Q1,17,|locate_fallback_strict,25Q1
+投資型商品及利變型年金的總保費收入在第幾頁可以看到？,第 20 頁,"NA
+
+缺少的期間/對象：第幾頁",0,25Q1,20,|locate_fallback_strict,25Q1
+FY24 的損益兩平資產報酬率是出現在第幾頁？,第 23 頁,"NA
+
+缺少 FY24 的損益兩平資產報酬率數據。",0,25Q1,23,|locate_fallback_strict,25Q1
+外幣資產避險結構圖位於第幾頁？,第 26 頁、第 49 頁,49,1,25Q1,49,"|locate_any_overlap gold=[26, 49] pred=[49]",25Q1
+1Q25 的費用率資訊位於哪一頁哪一區？,第 30 頁,8,0,25Q1,8,|locate_any_overlap gold=[30] pred=[8],25Q1
+1Q25 各保險項目的保費收入比例在哪一頁、哪個區塊？,第 32 頁,32,1,25Q1,32,|locate_any_overlap gold=[32] pred=[32],25Q1
+有效契約價值變動的各項構成項目出現在報告的哪一頁？,第 41 頁,41,1,25Q1,41,|locate_any_overlap gold=[41] pred=[41],25Q1
